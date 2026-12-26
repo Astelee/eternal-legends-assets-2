@@ -1,0 +1,32 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 537,
+                "h": 689
+            },
+            "sourceSize": {
+                "w": 800,
+                "h": 800
+            },
+            "spriteSourceSize": {
+                "x": 235,
+                "y": 8,
+                "w": 537,
+                "h": 689
+            }
+        }
+    },
+    "meta": {
+        "image": "2998.png",
+        "prefix": "mapmaterial/build/2998/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": -530,
+        "footY": -550
+    }
+}

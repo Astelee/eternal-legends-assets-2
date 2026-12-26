@@ -1,0 +1,34 @@
+{
+    "frames": {
+        "0000.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 125,
+                "h": 104
+            },
+            "sourceSize": {
+                "w": 128,
+                "h": 128
+            },
+            "spriteSourceSize": {
+                "x": 3,
+                "y": 14,
+                "w": 125,
+                "h": 104
+            }
+        }
+    },
+    "meta": {
+        "image": "2703.png",
+        "prefix": "mapmaterial/build/2703/",
+        "scale": "1"
+    },
+  "offset": {
+        "footX": -54,
+        "footY": -60,
+        "posY": -74,
+        "posX": -1
+    }
+}

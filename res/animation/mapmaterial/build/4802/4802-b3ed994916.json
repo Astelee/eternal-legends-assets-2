@@ -1,0 +1,104 @@
+{
+  "frames": {
+    "state1_0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 1,
+        "y": 1,
+        "w": 190,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 120
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 190,
+        "h": 118
+      }
+    },
+    "state2_0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 193,
+        "y": 1,
+        "w": 190,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 120
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 190,
+        "h": 118
+      }
+    },
+    "state3_0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 385,
+        "y": 1,
+        "w": 190,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 120
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 190,
+        "h": 118
+      }
+    },
+    "state4_0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 577,
+        "y": 1,
+        "w": 190,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 120
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 190,
+        "h": 118
+      }
+    },
+    "state5_0001.png": {
+      "frame": {
+        "idx": 0,
+        "x": 769,
+        "y": 1,
+        "w": 190,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 120
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 190,
+        "h": 118
+      }
+    }
+  },
+  "meta": {
+    "image": "4802.png",
+    "prefix": "mapmaterial/build/4802/",
+    "scale": "1"
+  }
+}

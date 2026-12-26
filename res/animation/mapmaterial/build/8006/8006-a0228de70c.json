@@ -1,0 +1,20 @@
+{
+  "frames" : { 
+    "0000.png" : {
+      "frame":{
+        "idx": 0,
+        "x" : 1,
+        "y" : 1,
+        "w" : 140,
+        "h" : 94
+      },
+      "sourceSize": { "w":140, "h":94 },
+      "spriteSourceSize": { "x":0, "y":0, "w":140, "h":94 }
+    }
+  },
+  "meta": {
+    "image": "8006.png",
+    "prefix": "8006/",
+    "scale": "1"
+  }
+}
