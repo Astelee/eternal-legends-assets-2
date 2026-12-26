@@ -1,0 +1,891 @@
+{
+    "frames": {
+        "level_Attack01_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 146,
+                "y": 941,
+                "w": 141,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 195,
+                "y": 315,
+                "w": 141,
+                "h": 71
+            }
+        },
+        "level_Attack01_002.png": {
+            "frame": {
+                "idx": 0,
+                "x": 146,
+                "y": 941,
+                "w": 141,
+                "h": 71
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 195,
+                "y": 315,
+                "w": 141,
+                "h": 71
+            }
+        },
+        "level_Attack01_003.png": {
+            "frame": {
+                "idx": 0,
+                "x": 351,
+                "y": 995,
+                "w": 138,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 180,
+                "y": 310,
+                "w": 138,
+                "h": 83
+            }
+        },
+        "level_Attack01_004.png": {
+            "frame": {
+                "idx": 0,
+                "x": 351,
+                "y": 995,
+                "w": 138,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 180,
+                "y": 310,
+                "w": 138,
+                "h": 83
+            }
+        },
+        "level_Attack01_005.png": {
+            "frame": {
+                "idx": 0,
+                "x": 391,
+                "y": 565,
+                "w": 111,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 182,
+                "y": 295,
+                "w": 111,
+                "h": 93
+            }
+        },
+        "level_Attack01_006.png": {
+            "frame": {
+                "idx": 0,
+                "x": 391,
+                "y": 565,
+                "w": 111,
+                "h": 93
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 182,
+                "y": 295,
+                "w": 111,
+                "h": 93
+            }
+        },
+        "level_Attack01_007.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1016,
+                "w": 89,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 165,
+                "y": 231,
+                "w": 89,
+                "h": 142
+            }
+        },
+        "level_Attack01_008.png": {
+            "frame": {
+                "idx": 0,
+                "x": 92,
+                "y": 1016,
+                "w": 116,
+                "h": 123
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 158,
+                "y": 253,
+                "w": 116,
+                "h": 123
+            }
+        },
+        "level_Attack01_009.png": {
+            "frame": {
+                "idx": 0,
+                "x": 351,
+                "y": 1080,
+                "w": 116,
+                "h": 87
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 181,
+                "y": 290,
+                "w": 116,
+                "h": 87
+            }
+        },
+        "level_Attack01_010.png": {
+            "frame": {
+                "idx": 0,
+                "x": 391,
+                "y": 660,
+                "w": 105,
+                "h": 108
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 293,
+                "w": 105,
+                "h": 108
+            }
+        },
+        "level_Attack01_011.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 714,
+                "w": 167,
+                "h": 139
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 293,
+                "w": 167,
+                "h": 139
+            }
+        },
+        "level_Attack01_012.png": {
+            "frame": {
+                "idx": 0,
+                "x": 198,
+                "y": 565,
+                "w": 191,
+                "h": 148
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 206,
+                "y": 293,
+                "w": 191,
+                "h": 148
+            }
+        },
+        "level_Attack01_013.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 561,
+                "w": 195,
+                "h": 151
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 206,
+                "y": 293,
+                "w": 195,
+                "h": 151
+            }
+        },
+        "level_Attack01_014.png": {
+            "frame": {
+                "idx": 0,
+                "x": 223,
+                "y": 409,
+                "w": 195,
+                "h": 154
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 209,
+                "y": 293,
+                "w": 195,
+                "h": 154
+            }
+        },
+        "level_Attack01_015.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 394,
+                "w": 220,
+                "h": 165
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 209,
+                "y": 293,
+                "w": 220,
+                "h": 165
+            }
+        },
+        "level_Attack01_016.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 255,
+                "w": 244,
+                "h": 137
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 318,
+                "w": 244,
+                "h": 137
+            }
+        },
+        "level_Attack01_017.png": {
+            "frame": {
+                "idx": 0,
+                "x": 250,
+                "y": 149,
+                "w": 246,
+                "h": 142
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 318,
+                "w": 246,
+                "h": 142
+            }
+        },
+        "level_Attack01_018.png": {
+            "frame": {
+                "idx": 0,
+                "x": 254,
+                "y": 1,
+                "w": 248,
+                "h": 146
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 318,
+                "w": 248,
+                "h": 146
+            }
+        },
+        "level_Attack01_019.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 1,
+                "w": 251,
+                "h": 138
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 201,
+                "y": 318,
+                "w": 251,
+                "h": 138
+            }
+        },
+        "level_Attack01_020.png": {
+            "frame": {
+                "idx": 0,
+                "x": 247,
+                "y": 293,
+                "w": 242,
+                "h": 114
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 203,
+                "y": 322,
+                "w": 242,
+                "h": 114
+            }
+        },
+        "level_Attack01_021.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 141,
+                "w": 247,
+                "h": 112
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 203,
+                "y": 322,
+                "w": 247,
+                "h": 112
+            }
+        },
+        "level_Attack01_022.png": {
+            "frame": {
+                "idx": 0,
+                "x": 323,
+                "y": 839,
+                "w": 148,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 203,
+                "y": 322,
+                "w": 148,
+                "h": 69
+            }
+        },
+        "level_Attack01_023.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 945,
+                "w": 141,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 196,
+                "y": 317,
+                "w": 141,
+                "h": 69
+            }
+        },
+        "level_Attack01_024.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 945,
+                "w": 141,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 196,
+                "y": 317,
+                "w": 141,
+                "h": 69
+            }
+        },
+        "level_Attack01_025.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 945,
+                "w": 141,
+                "h": 69
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 196,
+                "y": 317,
+                "w": 141,
+                "h": 69
+            }
+        },
+        "level_Stand_001.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 855,
+                "w": 143,
+                "h": 88
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 187,
+                "y": 300,
+                "w": 143,
+                "h": 88
+            }
+        },
+        "level_Stand_002.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 855,
+                "w": 143,
+                "h": 88
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 187,
+                "y": 300,
+                "w": 143,
+                "h": 88
+            }
+        },
+        "level_Stand_003.png": {
+            "frame": {
+                "idx": 0,
+                "x": 1,
+                "y": 855,
+                "w": 143,
+                "h": 88
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 187,
+                "y": 300,
+                "w": 143,
+                "h": 88
+            }
+        },
+        "level_Stand_004.png": {
+            "frame": {
+                "idx": 0,
+                "x": 210,
+                "y": 1014,
+                "w": 139,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 184,
+                "y": 292,
+                "w": 139,
+                "h": 95
+            }
+        },
+        "level_Stand_005.png": {
+            "frame": {
+                "idx": 0,
+                "x": 210,
+                "y": 1014,
+                "w": 139,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 184,
+                "y": 292,
+                "w": 139,
+                "h": 95
+            }
+        },
+        "level_Stand_006.png": {
+            "frame": {
+                "idx": 0,
+                "x": 210,
+                "y": 1014,
+                "w": 139,
+                "h": 95
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 184,
+                "y": 292,
+                "w": 139,
+                "h": 95
+            }
+        },
+        "level_Stand_007.png": {
+            "frame": {
+                "idx": 0,
+                "x": 319,
+                "y": 910,
+                "w": 143,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 185,
+                "y": 300,
+                "w": 143,
+                "h": 83
+            }
+        },
+        "level_Stand_008.png": {
+            "frame": {
+                "idx": 0,
+                "x": 319,
+                "y": 910,
+                "w": 143,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 185,
+                "y": 300,
+                "w": 143,
+                "h": 83
+            }
+        },
+        "level_Stand_009.png": {
+            "frame": {
+                "idx": 0,
+                "x": 319,
+                "y": 910,
+                "w": 143,
+                "h": 83
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 185,
+                "y": 300,
+                "w": 143,
+                "h": 83
+            }
+        },
+        "level_Stand_010.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 785,
+                "w": 151,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 313,
+                "w": 151,
+                "h": 67
+            }
+        },
+        "level_Stand_011.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 785,
+                "w": 151,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 313,
+                "w": 151,
+                "h": 67
+            }
+        },
+        "level_Stand_012.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 785,
+                "w": 151,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 313,
+                "w": 151,
+                "h": 67
+            }
+        },
+        "level_Stand_013.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 715,
+                "w": 157,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 314,
+                "w": 157,
+                "h": 68
+            }
+        },
+        "level_Stand_014.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 715,
+                "w": 157,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 314,
+                "w": 157,
+                "h": 68
+            }
+        },
+        "level_Stand_015.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 715,
+                "w": 157,
+                "h": 68
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 314,
+                "w": 157,
+                "h": 68
+            }
+        },
+        "level_Stand_016.png": {
+            "frame": {
+                "idx": 0,
+                "x": 329,
+                "y": 770,
+                "w": 156,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 183,
+                "y": 318,
+                "w": 156,
+                "h": 67
+            }
+        },
+        "level_Stand_017.png": {
+            "frame": {
+                "idx": 0,
+                "x": 329,
+                "y": 770,
+                "w": 156,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 183,
+                "y": 318,
+                "w": 156,
+                "h": 67
+            }
+        },
+        "level_Stand_018.png": {
+            "frame": {
+                "idx": 0,
+                "x": 329,
+                "y": 770,
+                "w": 156,
+                "h": 67
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 183,
+                "y": 318,
+                "w": 156,
+                "h": 67
+            }
+        },
+        "level_Stand_019.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 854,
+                "w": 147,
+                "h": 85
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 303,
+                "w": 147,
+                "h": 85
+            }
+        },
+        "level_Stand_020.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 854,
+                "w": 147,
+                "h": 85
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 303,
+                "w": 147,
+                "h": 85
+            }
+        },
+        "level_Stand_021.png": {
+            "frame": {
+                "idx": 0,
+                "x": 170,
+                "y": 854,
+                "w": 147,
+                "h": 85
+            },
+            "sourceSize": {
+                "w": 500,
+                "h": 500
+            },
+            "spriteSourceSize": {
+                "x": 186,
+                "y": 303,
+                "w": 147,
+                "h": 85
+            }
+        }
+    },
+    "meta": {
+        "image": "2.png",
+        "prefix": "equip/pet_1023_follow/2/",
+        "scale": "1"
+    },
+    "offset": {
+        "footX": 250.6,
+        "footY": 400,
+        "bodyX": 261.1,
+        "bodyY": 362,
+        "headX": 270.1,
+        "headY": 311.45
+    }
+}
