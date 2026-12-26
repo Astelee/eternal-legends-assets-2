@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "tileSize": 256,
+  "block": 4,
+  "row": 36,
+  "col": 26,
+  "atlasExt": "jpg"
+}
